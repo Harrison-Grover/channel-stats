@@ -16,7 +16,7 @@
 </nav>
 
 <h1>Privacy Policy</h1>
-<p class="meta">Pigcat222 Stats · Effective date: 8 December 2026 · Last updated: 8 December 2026</p>
+<p class="meta">Pigcat222 Stats · Effective date: 8 December 2026 · Last updated: 9 December 2026</p>
 
 <p>
   This Privacy Policy explains how <strong>Pigcat222 Stats</strong> (“the App”, “we”, “us”) accesses, uses,
@@ -115,10 +115,14 @@
 
 <h2>5. How the information is stored</h2>
 <ul>
-  <li><strong>Credentials:</strong> the OAuth client ID, client secret and refresh token are stored as
-    encrypted <a href="https://docs.github.com/en/actions/security-for-github-actions/security-guides/using-secrets-in-github-actions">GitHub
-    Actions secrets</a>. Once saved, they cannot be read back, even by the Owner. They are never committed to
-    any code repository. Any temporary local copy made during sign-in is deleted once the secrets are saved.</li>
+  <li><strong>Credentials:</strong> the Google refresh token, which grants access to channel data, is stored
+    only as an encrypted
+    <a href="https://docs.github.com/en/actions/security-for-github-actions/security-guides/using-secrets-in-github-actions">GitHub
+    Actions secret</a>. Once saved, it cannot be read back, even by the Owner, and it is never committed to
+    any code repository. Any temporary local copy made during sign-in is deleted once the secret is saved.
+    The App's own OAuth client ID and client secret identify the App, not any user, and give no access to
+    data on their own. They are kept in the Owner's private GitHub repository so the Owner can sign in again
+    from any of their devices.</li>
   <li><strong>Statistics snapshots:</strong> each snapshot is saved as files (a summary and the underlying
     numbers) in the Owner's <strong>private</strong> GitHub repository, which only the Owner can access.
     Copies may also exist on the Owner's own computers when the repository is downloaded.</li>
